@@ -436,4 +436,8 @@ Each problem has its own folder -
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Dhillon001/Leetcode/tree/master/0032-longest-valid-parentheses) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Dhillon001/Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
